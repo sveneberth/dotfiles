@@ -2,6 +2,9 @@
 # the aliases last, so a new machine needs only the one line in ~/.bashrc.
 . "$HOME/dotfiles/profile"
 
+# globs like * also match hidden files (.bash_history.bak-…)
+shopt -s dotglob
+
 # git
 #alias gitsub="git submodule init && git submodule update --recursive"
 
